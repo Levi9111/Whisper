@@ -26,7 +26,7 @@ const Header = () => {
         <Pressable
           className='size-10 bg-primary rounded-full items-center justify-center
         '
-          // onPress={() => router.push('new-chat')}
+          onPress={() => router.push('/new-chat')}
         >
           <Ionicons name='create-outline' size={20} color={'#0D0D0F'} />
         </Pressable>
@@ -85,9 +85,9 @@ const ChatsTab = () => {
       pathname: '/chat/[id]',
       params: {
         id: chat._id,
-        participantId: chat.participant._id,
-        name: chat.participant.name,
-        avatar: chat.participant.avatar,
+        participantId: chat.participants._id,
+        name: chat.participants.name,
+        avatar: chat.participants.avatar,
       },
     });
   };
@@ -117,7 +117,7 @@ const ChatsTab = () => {
             iconColor='#6B6B70'
             iconSize={64}
             buttonLabel='New Chat'
-            onPressButton={() => console.log('Pressed')}
+            onPressButton={() => router.push('/new-chat')}
           />
         }
       />
