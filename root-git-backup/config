@@ -1,0 +1,72 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[branch "main"]
+	gk-last-accessed = 2026-01-28T12:48:16.336Z
+	remote = origin
+	merge = refs/heads/main
+	gk-last-modified = 2026-01-20T12:57:02.215Z
+	vscode-merge-base = origin/main
+[remote "origin"]
+	url = git@github.com:Levi9111/Whisper.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "db-setup"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/db-setup
+	gk-last-accessed = 2026-01-16T06:24:14.282Z
+	gk-last-modified = 2026-01-16T06:24:14.282Z
+[branch "auth-routes-controllers"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/auth-routes-controllers
+	gk-last-accessed = 2026-01-16T12:39:24.222Z
+	gk-last-modified = 2026-01-16T12:40:08.628Z
+[branch "routes-management"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/routes-management
+	gk-last-accessed = 2026-01-17T03:35:16.500Z
+	gk-last-modified = 2026-01-16T14:35:48.792Z
+[branch "Socket"]
+	vscode-merge-base = origin/routes-management
+	remote = origin
+	merge = refs/heads/Socket
+	gk-last-accessed = 2026-01-17T05:29:48.643Z
+	gk-last-modified = 2026-01-17T05:29:48.643Z
+[branch "rn-setup"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/rn-setup
+	gk-last-accessed = 2026-01-17T08:17:23.474Z
+	gk-last-modified = 2026-01-17T08:18:14.841Z
+[branch "mobile-auth-setup"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/mobile-auth-setup
+	gk-last-accessed = 2026-01-20T12:50:17.198Z
+	gk-last-modified = 2026-01-20T12:50:17.198Z
+[branch "socket-io-setup"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/socket-io-setup
+[branch "auth-sync-mobile"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/auth-sync-mobile
+[branch "cahts-tab"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/cahts-tab
+	gk-last-accessed = 2026-01-28T16:26:30.042Z
+	gk-last-modified = 2026-01-28T16:26:30.042Z
+[branch "Login-page-Animation"]
+	vscode-merge-base = origin/cahts-tab
+	remote = origin
+	merge = refs/heads/Login-page-Animation
+	gk-last-accessed = 2026-01-28T16:47:45.155Z
+	gk-last-modified = 2026-01-28T16:47:52.529Z
+[branch "new-chat-screen"]
+	vscode-merge-base = origin/main

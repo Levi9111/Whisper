@@ -69,6 +69,19 @@ export default Sentry.wrap(function RootLayout() {
                 animation: 'fade',
               }}
             />
+            <Stack.Screen
+              name='new-chat'
+              options={{
+                animation: 'slide_from_bottom',
+                presentation: 'transparentModal',
+                gestureEnabled: true,
+                gestureDirection: 'vertical',
+                animationDuration: 300,
+                contentStyle: {
+                  backgroundColor: 'transparent',
+                },
+              }}
+            />
           </Stack>
         </SafeAreaProvider>
       </QueryClientProvider>
