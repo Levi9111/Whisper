@@ -120,7 +120,7 @@ export const useSocketStore = create<SocketState>((set, get) => ({
       if (currentChatId !== message.chat) {
         const chats = queryClient.getQueryData<Chat[]>(['chats']);
         const chat = chats?.find((c) => c._id === message.chat);
-        if (chat?.participant && senderId === chat.participant._id) {
+        if (chat?.participants && senderId === chat.participants._id) {
           set((state) => ({
             unreadChats: new Set([...state.unreadChats, message.chat]),
           }));

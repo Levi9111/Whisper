@@ -11,9 +11,8 @@ const ChatItem = ({ chat, onPress }: { chat: Chat; onPress: () => void }) => {
   const { participants } = chat;
   const { onlineUsers, typingUsers, unreadChats } = useSocketStore();
 
-  // Update these with actual logic from your store
   const isOnline = onlineUsers.has(participants._id);
-  const isTyping = typingUsers.has(participants._id);
+  const isTyping = typingUsers.get(chat._id) === participants._id;
   const hasUnread = unreadChats.has(chat._id);
 
   return (
