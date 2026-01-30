@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[branch "master"]
+	gk-last-accessed = 2026-01-30T05:40:41.773Z
+	remote = origin
+	merge = refs/heads/master
+	vscode-merge-base = origin/master
+[remote "origin"]
+	url = https://github.com/Levi9111/mobile.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "new-chat-screen"]
+	vscode-merge-base = origin/master
+	remote = origin
+	merge = refs/heads/new-chat-screen
+	gk-last-accessed = 2026-01-30T06:56:17.394Z
+	gk-last-modified = 2026-01-30T06:56:33.441Z
